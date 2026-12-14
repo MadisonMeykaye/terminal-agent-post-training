@@ -1,0 +1,595 @@
+{
+
+  "passed": true,
+
+  "native_epoch_order_verified_against_all_34_logged_token_counts": true,
+
+  "completed_updates": 34,
+
+  "failing_update_candidates": [
+
+    {
+
+      "pair_id": "dpo2048-1292",
+
+      "chosen": 21053,
+
+      "rejected": 13401,
+
+      "microbatch": 1,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1629",
+
+      "chosen": 11924,
+
+      "rejected": 7018,
+
+      "microbatch": 1,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0883",
+
+      "chosen": 14085,
+
+      "rejected": 10166,
+
+      "microbatch": 2,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0461",
+
+      "chosen": 5560,
+
+      "rejected": 3640,
+
+      "microbatch": 2,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0930",
+
+      "chosen": 9989,
+
+      "rejected": 5576,
+
+      "microbatch": 3,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0784",
+
+      "chosen": 11420,
+
+      "rejected": 6923,
+
+      "microbatch": 3,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1761",
+
+      "chosen": 8787,
+
+      "rejected": 5149,
+
+      "microbatch": 4,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1062",
+
+      "chosen": 10111,
+
+      "rejected": 6965,
+
+      "microbatch": 4,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1921",
+
+      "chosen": 5564,
+
+      "rejected": 4030,
+
+      "microbatch": 5,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0346",
+
+      "chosen": 5212,
+
+      "rejected": 4289,
+
+      "microbatch": 5,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0939",
+
+      "chosen": 9252,
+
+      "rejected": 6970,
+
+      "microbatch": 6,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1723",
+
+      "chosen": 6265,
+
+      "rejected": 4580,
+
+      "microbatch": 6,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1927",
+
+      "chosen": 4338,
+
+      "rejected": 3228,
+
+      "microbatch": 7,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1679",
+
+      "chosen": 15379,
+
+      "rejected": 9577,
+
+      "microbatch": 7,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1926",
+
+      "chosen": 5066,
+
+      "rejected": 3613,
+
+      "microbatch": 8,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0834",
+
+      "chosen": 8489,
+
+      "rejected": 6915,
+
+      "microbatch": 8,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0495",
+
+      "chosen": 10170,
+
+      "rejected": 7232,
+
+      "microbatch": 9,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0923",
+
+      "chosen": 10926,
+
+      "rejected": 7961,
+
+      "microbatch": 9,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0188",
+
+      "chosen": 14047,
+
+      "rejected": 9816,
+
+      "microbatch": 10,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1793",
+
+      "chosen": 6390,
+
+      "rejected": 4595,
+
+      "microbatch": 10,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0862",
+
+      "chosen": 13352,
+
+      "rejected": 9778,
+
+      "microbatch": 11,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1136",
+
+      "chosen": 6705,
+
+      "rejected": 4589,
+
+      "microbatch": 11,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0383",
+
+      "chosen": 9561,
+
+      "rejected": 7253,
+
+      "microbatch": 12,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0905",
+
+      "chosen": 5811,
+
+      "rejected": 3877,
+
+      "microbatch": 12,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0001",
+
+      "chosen": 10045,
+
+      "rejected": 5795,
+
+      "microbatch": 13,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0460",
+
+      "chosen": 4655,
+
+      "rejected": 4207,
+
+      "microbatch": 13,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1862",
+
+      "chosen": 5608,
+
+      "rejected": 4440,
+
+      "microbatch": 14,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1458",
+
+      "chosen": 10358,
+
+      "rejected": 7755,
+
+      "microbatch": 14,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0283",
+
+      "chosen": 12651,
+
+      "rejected": 7169,
+
+      "microbatch": 15,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0810",
+
+      "chosen": 26957,
+
+      "rejected": 14870,
+
+      "microbatch": 15,
+
+      "rank": 1
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0682",
+
+      "chosen": 12494,
+
+      "rejected": 7492,
+
+      "microbatch": 16,
+
+      "rank": 0
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0864",
+
+      "chosen": 5173,
+
+      "rejected": 4483,
+
+      "microbatch": 16,
+
+      "rank": 1
+
+    }
+
+  ],
+
+  "longest_train_pairs": [
+
+    {
+
+      "pair_id": "dpo2048-0022",
+
+      "chosen": 27429,
+
+      "rejected": 17065
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0715",
+
+      "chosen": 27404,
+
+      "rejected": 19657
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0810",
+
+      "chosen": 26957,
+
+      "rejected": 14870
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1735",
+
+      "chosen": 25414,
+
+      "rejected": 15471
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0742",
+
+      "chosen": 24936,
+
+      "rejected": 14934
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0691",
+
+      "chosen": 23703,
+
+      "rejected": 13329
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0815",
+
+      "chosen": 23682,
+
+      "rejected": 15525
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0136",
+
+      "chosen": 23470,
+
+      "rejected": 17750
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1944",
+
+      "chosen": 23134,
+
+      "rejected": 16588
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1171",
+
+      "chosen": 23124,
+
+      "rejected": 17525
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1513",
+
+      "chosen": 23040,
+
+      "rejected": 13284
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0911",
+
+      "chosen": 22732,
+
+      "rejected": 13542
+
+    }
+
+  ],
+
+  "train_pairs": 1822,
+
+  "updates": 57,
+
+  "activation_offloading_enabled": true,
+
+  "GPU_used": false,
+
+  "GPU_memory_validation": "pending; CPU cannot measure CUDA kernels or peak memory"
+
+}

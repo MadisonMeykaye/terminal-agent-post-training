@@ -1,0 +1,137 @@
+{
+
+  "sample_count": 10,
+
+  "retained": 10,
+
+  "rejected": 0,
+
+  "policy": "Negative erroneous reasoning, invalid actions, repetition and equal-length truncation are allowed. No sample removed for negative answer quality.",
+
+  "checks": "All 2024 pair source identity, scored token equality, mask lengths, prefix and sequence bounds checked.",
+
+  "samples": [
+
+    {
+
+      "pair_id": "dpo2048-1348",
+
+      "subtype": "mixed_alternating_phases",
+
+      "task_id": "dependency_management_task_3472",
+
+      "tokens": 2032
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0351",
+
+      "subtype": "variant_script_environment_id",
+
+      "task_id": "debugging_task_3259",
+
+      "tokens": 770
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1808",
+
+      "subtype": "semantic_verification_check",
+
+      "task_id": "file_operations_task_4709",
+
+      "tokens": 805
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1738",
+
+      "subtype": "mixed_semantic_to_exact",
+
+      "task_id": "debugging_task_1528",
+
+      "tokens": 917
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0038",
+
+      "subtype": "exact_formula",
+
+      "task_id": "data_science_task_2228",
+
+      "tokens": 1910
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1541",
+
+      "subtype": "semantic_diagnosis_repair",
+
+      "task_id": "debugging_task_0853",
+
+      "tokens": 1176
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1038",
+
+      "subtype": "long_data_expansion",
+
+      "task_id": "data_science_task_4522",
+
+      "tokens": 872
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1177",
+
+      "subtype": "mixed_exact_variant",
+
+      "task_id": "data_processing_task_2583",
+
+      "tokens": 2586
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-0753",
+
+      "subtype": "exact_code",
+
+      "task_id": "software_engineering_task_4708",
+
+      "tokens": 4739
+
+    },
+
+    {
+
+      "pair_id": "dpo2048-1668",
+
+      "subtype": "mixed_alternating_phases",
+
+      "task_id": "dependency_management_task_3995",
+
+      "tokens": 1197
+
+    }
+
+  ]
+
+}

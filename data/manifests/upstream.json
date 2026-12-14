@@ -1,0 +1,18 @@
+{
+  "model": {
+    "repo": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c"
+  },
+  "nvidia": {
+    "repo": "nvidia/Nemotron-Terminal-Corpus",
+    "revision": "67a3e039a1b07079c04dcf9d0d03fc5798e24fd9",
+    "license": "CC-BY-4.0"
+  },
+  "tmax": {
+    "repo": "allenai/tmax-sft",
+    "revision": "9d6ab7471ffa2884b2ef0cd2b7e5e22a027ff1b4",
+    "subset": "thinking_only_success",
+    "license": "ODC-BY (dataset card)"
+  },
+  "release_scope": "source attribution, curation decisions, split/length manifests, training code, all600 audited TBLite records; not full upstream dataset/model redistribution"
+}

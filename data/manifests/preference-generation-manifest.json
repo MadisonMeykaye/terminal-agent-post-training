@@ -1,0 +1,147 @@
+{
+
+  "target": 2048,
+
+  "model": "qwen3.8-flash",
+
+  "source_rows": 2048,
+
+  "imported_pairs": 32,
+
+  "seed_errors": [],
+
+  "seed_source_ids": [
+
+    "0495e456f8a50ce14f21f583d94f311bb38e80957ee4700eaa629c1a99272e58",
+
+    "0839dde64687680d9ae7aabfc7b609fb7fc9cfd4e9c2819dfa38d3324acab3d2",
+
+    "08b4ad76d53d5402ca5a3b9a58068dfd822a318568e9377f1bab52bf99502109",
+
+    "14f23db151d0d3600b9f1eb0cab7319f47de1ee905bf8bed268b75b59549a0a9",
+
+    "182c8bf03137f5804fad87abac3a6995803cc41332dd52523f5670fac1d90f50",
+
+    "30732b1b0319db0bd75da93827602ed9eb661b4de079b5ac682d699103219fed",
+
+    "3617f6210a59317790bb7424fa05dcdf1bf47aea12945b1d104ecf53e6fe6ea2",
+
+    "39fa1a3292c177e8ce08446d9edd62dec823c8ae48fdf1cfe50d023fe959dbce",
+
+    "3b5d96f68a8f230636d87506db18c37af70a31f96c920e337f138572fb7c9e76",
+
+    "4d9b005bbc966f908c380a39b0915f9e843a085887c1fa5fe398245df6fbdb88",
+
+    "56af22646a2ca46557dd4bcbb2b74b5f8caf1ce9cbf7087942066b390d73f0b1",
+
+    "78d12111822b01a0d8fee639d81b09c6e649ce151cea0f5df61d60e6014cdfcc",
+
+    "8552e0e334f84b3781762362fb6ca41682c8fb209a2ecfe2dff0df0d0ffdbf64",
+
+    "8e4c0bcb94650fba85173dda55f42eb1d7ca3da510c37ccd2496a487ecd16172",
+
+    "93416c717605020c8f69e836d96e3c304e9f629716f00d926d87b88d838f2fe8",
+
+    "9410cbc798302f2c8eaa80e0f9bb7a561f4070e02840aa558f7fa0cb4502546b",
+
+    "96f6f0dd0672dc0157397d4c3deeb826b74239f3aa7c471a5df6cd7db6f70fe4",
+
+    "a6a5e971194dd68a7f814309b3254ec557241e40c4f13c4ae60d2f4d4ac08acd",
+
+    "b70c3fc3f10ca75b6d3b37cf0f8f5d17c9c6aa72119fcd793269905aad49101c",
+
+    "bcd0e347d9d84a18da6584b5f37bbc5e7452a91bf11d3e70c620788512b5d610",
+
+    "c1f76b480b6cb080a2f5ded81340e2708cbefd8cc19fee7712f831497a7e6e04",
+
+    "dbbf55e4819f6f87c959d58c7bce91568649bea31048b73690eb2f6fcc5ccfbf",
+
+    "df6a03ec02f8d2734b39961504bfc429fd9506d89684faf6991b325c857771b7",
+
+    "eaae5fabaa15d9573eafd458031428b22b2d2e18c0d34162c363f1fa20481555",
+
+    "f4e9755d1711227a5c8624e2bca798e9d9f934cc5b00687f1a03be29cb5be44e",
+
+    "f64de7d64bcd943c44cf33771b9df2319e76a34e27d69c2dd80e6cf5259f6791",
+
+    "f77e1c65c773d390f166db16ba8cc3d2f89bd752ee55995a0077548459e378e6",
+
+    "f8f3d40bd3c0aeba6af8abeee2e4fadfc8d972fee926cde8e1eb03bbf1b1d3fe",
+
+    "fc55e0d50eb7ec7873963bec87311919421a77d45d59a6f9a085815ad03a91e2",
+
+    "ffd1bf998f62bf1096d24f11fc0a27855cf81f52983aed5bd40f99e8ba8c664e"
+
+  ],
+
+  "new_slots": 2016,
+
+  "quotas": {
+
+    "exact_code": 64,
+
+    "exact_comment": 64,
+
+    "exact_command": 64,
+
+    "exact_digit_character": 64,
+
+    "exact_analysis": 64,
+
+    "exact_formula": 64,
+
+    "variant_script_environment_id": 64,
+
+    "variant_identifier": 64,
+
+    "variant_growing_function_name": 64,
+
+    "variant_growing_command_parameters": 64,
+
+    "variant_local_code": 64,
+
+    "variant_analysis_wording": 64,
+
+    "semantic_math_constraints": 128,
+
+    "semantic_algorithm_reversal": 128,
+
+    "semantic_diagnosis_repair": 128,
+
+    "semantic_verification_check": 128,
+
+    "mixed_exact_variant": 128,
+
+    "mixed_semantic_to_exact": 128,
+
+    "mixed_intra_cross": 128,
+
+    "mixed_alternating_phases": 128,
+
+    "long_code_implementation": 64,
+
+    "long_data_expansion": 64,
+
+    "long_structured_cases_config": 64,
+
+    "long_progressive_analysis": 64
+
+  },
+
+  "concurrency": 4,
+
+  "max_sources_per_slot": 3,
+
+  "max_generation_attempts_per_source": 2,
+
+  "budget_cny": 350,
+
+  "source_commands_executed": false,
+
+  "skill_sha256": "3f46500fc65f4fe1ccfbe89f6b1a0de538a526acf2879416c17c27c8fc6dc370",
+
+  "source_pool_sha256": "e4d60abefbf0cbab011a84d1af1ea66ba1560beacd296a1e03feeb21ed060a4f",
+
+  "new_positive_screening": "C:\\Users\\Administrator\\Documents\\ChatGPT\\OPSD\\skyrl_harbor_repro\\evidence\\dpo-positive-add80-draw250-20261205\\selection-summary.json"
+
+}

@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "date": "2026-12-02",
+  "scope": "CPU fault-injection acceptance of the actual patched SkyRL loop, native dataloaders, real tiny AdamW updates and NeMo lifecycle",
+  "cpu_recovery_tests": 15,
+  "launch_regression_tests": 8,
+  "test_details": {
+    "suite": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "15",
+      "time": "24.836",
+      "timestamp": "2026-12-02T15:20:01.157259+08:00",
+      "hostname": "vclab-gpuserver-57"
+    },
+    "test_cases": [
+      "test_resume_matches_uninterrupted_actual_updates_and_rng[sequential]",
+      "test_resume_matches_uninterrupted_actual_updates_and_rng[random]",
+      "test_global_best_survives_rollback_and_local_patience_restores",
+      "test_early_stop_final_cursor_and_zero_update_reload",
+      "test_failure_after_publish_still_has_complete_monitoring_state",
+      "test_missing_component_is_never_published_and_old_checkpoint_survives",
+      "test_restore_sampler_failure_aborts_before_any_update",
+      "test_sigkill_mid_save_falls_back_and_resumes[kill-during-save-ckpts-3-1]",
+      "test_sigkill_mid_save_falls_back_and_resumes[kill-during-export-exports-4-3]",
+      "test_failure_between_latest_pointer_and_publication_keeps_old_checkpoint",
+      "test_changed_dataset_aborts_resume_before_any_update",
+      "test_filesystem_without_symlinks_uses_upstream_pointer_fallback",
+      "test_resume_at_epoch_boundary_has_next_epoch_cursor",
+      "test_torn_jsonl_tail_is_repaired_but_interior_corruption_is_rejected",
+      "test_native_model_math_and_upstream_lifecycle_are_unchanged"
+    ],
+    "plot": {
+      "training_updates_recorded": 1,
+      "validation_observations_recorded": 2,
+      "training_steps": [
+        1
+      ],
+      "validation_steps": [
+        0,
+        1
+      ],
+      "best_step": 1,
+      "steps_per_epoch": null,
+      "planned_max_steps": 1,
+      "output": "/home/SANDBOX_USER/skyrl-harbor-prep-20261128-cache/sft-terminal-20261201/checkpoint-fix-20261202/historical-smoke-plot"
+    },
+    "tested_source_sha256": {
+      "sft_checkpoint_io.py": "302705848e54d068edf1096d83e927692c6e64d1d117003a34e7e7b9b7434c8b",
+      "sft_checkpointing.py": "eb10db6dca8bfb218bb812a85ef9bb9ac8f292401ef903033e74eee0d7518105",
+      "sft_formal_callbacks.py": "22c08789be6e2f7371714ccab5b15d8a165de0fa05766bac4c312e36ca45f9ea",
+      "sft_formal_entrypoint.py": "d526ce3b561c4b68e70fe0513237fa5acca7af4d7bb3fcf28ea18ffa239ec4ca",
+      "sft_stop_control_patch.py": "4290e0419a9a4ae01e982a8d3fba48cdf6da804f8acf27b51460d901b63ba8d6",
+      "plot_training_curves.py": "6b007592e668be90043fb96b653072162e28f3bed59a960a08779a26df833b85"
+    }
+  },
+  "upstream": {
+    "repository": "https://github.com/NVIDIA-NeMo/Automodel",
+    "commit": "71b12b1a9a71d5821982a1a5f19aec421e5de06b",
+    "pull_request": "https://github.com/NVIDIA-NeMo/Automodel/pull/3261",
+    "license": "Apache-2.0",
+    "filesystem_helpers": [
+      "_checkpoint_contains_target",
+      "_checkpoint_step_num",
+      "_is_checkpoint_pointer_text_file",
+      "_list_existing_checkpoints",
+      "_resolve_checkpoint_pointer_target",
+      "clear_checkpoint_incomplete",
+      "find_latest_checkpoint",
+      "find_pointer_protected_checkpoints",
+      "format_missing_checkpoint_dir_error",
+      "is_checkpoint_incomplete",
+      "is_cloud_path",
+      "list_automodel_checkpoints",
+      "mark_checkpoint_incomplete",
+      "read_checkpoint_metric",
+      "read_checkpoint_pointer",
+      "resolve_restore_from_to_checkpoint_dir"
+    ],
+    "adaptations": [
+      "lifecycle.py: import filesystem helpers from .utils; lifecycle method bodies unchanged",
+      "utils.py: extract transitive filesystem-helper closure; omit tensor/model loading dependencies",
+      "directory regex: SkyRL global_step_N plus optional HF export version suffix"
+    ],
+    "sha256": {
+      "lifecycle.py": "e0e0b4a2231e21fd654dde40c4fef2a2fd3ad03a5d9c67a9c0f01ed414bfec84",
+      "utils.py": "964c6debcf46c9193dda1b4fe93e6d2ef63765960d63f5c199f73d8511ddfc0d",
+      "upstream\\lifecycle.py": "d412b1f0872fbbabca4253078fb5c32d4a6f0eebd9fe303aaf14c14b000f9be3",
+      "upstream\\utils.py": "839a2432e2d42c86f84511c4ed0199ba491c5c67f36234d26eda6f80155f747c",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "native_model_math_changed": false,
+  "new_Qwen_GPU_test_performed": false,
+  "formal_training_started": false,
+  "limitations": [
+    "CPU tests substitute a tiny dispatcher for distributed CUDA computation/serialization; existing real Qwen GPU save/reload evidence is historical",
+    "This tests process interruption and filesystem publication, not physical-storage power-loss durability",
+    "Cloud staging/current-data sync and launch hash freeze remain pending; formal execution remains disabled",
+    "Native SkyRL random sampling is exact within the resumed epoch; subsequent epoch reshuffling may differ, as documented by its native dataloader. The random bitwise-equivalence test covers the resumed current epoch; epoch-boundary cursor coverage uses sequential sampling."
+  ],
+  "launcher_source_sha256": "a95ee37e5c30e035533c6886d8c383b8c1f05101c9d564fbfc9ce586605d6370",
+  "cloud_probe": {
+    "ssh_reachable": false,
+    "observed_error": "connection refused at configured endpoint",
+    "cloud_deployed": false,
+    "gpu_started": false
+  }
+}

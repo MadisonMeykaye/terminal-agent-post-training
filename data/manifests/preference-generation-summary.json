@@ -1,0 +1,71 @@
+{
+
+  "status": "stopped_incomplete",
+
+  "accepted": 2024,
+
+  "target": 2048,
+
+  "api_requests": 7337,
+
+  "list_price_equivalent_cny": 146.298868,
+
+  "inflight_sources": 0,
+
+  "failed_slots": [
+
+    "dpo2048-0137",
+
+    "dpo2048-0176",
+
+    "dpo2048-0296",
+
+    "dpo2048-0342",
+
+    "dpo2048-0486",
+
+    "dpo2048-0929",
+
+    "dpo2048-0965",
+
+    "dpo2048-1160",
+
+    "dpo2048-1708",
+
+    "dpo2048-1682",
+
+    "dpo2048-1774",
+
+    "dpo2048-1797",
+
+    "dpo2048-1804",
+
+    "dpo2048-1851",
+
+    "dpo2048-1859",
+
+    "dpo2048-1866",
+
+    "dpo2048-1867",
+
+    "dpo2048-1891",
+
+    "dpo2048-1949",
+
+    "dpo2048-1963",
+
+    "dpo2048-1965",
+
+    "dpo2048-1988",
+
+    "dpo2048-2005",
+
+    "dpo2048-1715"
+
+  ],
+
+  "stop_reason": "candidate_pool_exhausted",
+
+  "updated_at": "2026-12-05T12:07:35.207470+00:00"
+
+}

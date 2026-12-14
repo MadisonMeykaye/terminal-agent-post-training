@@ -1,0 +1,39 @@
+{
+
+  "passed": true,
+
+  "native_mixed_loss_equals_sum": true,
+
+  "native_mixed_gradient_equals_sum": true,
+
+  "toy_losses": [
+
+    0.6931471824645996,
+
+    4.152492523193359,
+
+    1.5236456394195557
+
+  ],
+
+  "initial_validation": {
+
+    "sft_loss": 0.36188092027526525,
+
+    "dpo_loss": 0.6931471805599453,
+
+    "sft_weight": 0.2,
+
+    "combined_loss": 0.7655233646149984,
+
+    "val_sha256": "8d6f3fee0e915e99cc53023bbbb02c0fa9c9316d6c810ea30e7505d4da123019",
+
+    "method": "mean per-example chosen masked NLL from existing fixed step78 reference logps, matching eval micro batch 1",
+
+    "GPU_used": false
+
+  },
+
+  "GPU_used": false
+
+}

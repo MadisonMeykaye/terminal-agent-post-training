@@ -1,0 +1,344 @@
+[
+  {
+    "source": "evidence/tblite-three-model-repeat-20261211/unified-stage-metrics.csv",
+    "source_sha256": "a2a6f580d8127170a8021a50621780a051bfd9c0232ae375a1d87addc88971a0",
+    "release": "results/tblite/stage-metrics.csv",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/config.json",
+    "source_sha256": "97659281ee9b4f3e0a6c5e655997396addc372b3dddf606c3a884a6301105727",
+    "release": "configs/dpo-historical.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/prepared/chat_template.jinja",
+    "source_sha256": "f9a65e141a07da655b94dc4277bb6966d76b01bef442816af31997bc4a3d9ce6",
+    "release": "configs/chat_template.jinja",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/prepared/manifest.json",
+    "source_sha256": "232e921fa4ac72032a5e50cbeccc31b9e48c63c32eb73fa01896d3a3a4f5a406",
+    "release": "data/manifests/preference-split.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/prepared/train-length-selection.json",
+    "source_sha256": "2df198ce429fa72646f3a8cc6f5fdc5c3ff9a630bada618b48fb18fdbfef0a46",
+    "release": "data/manifests/preference-length-selection.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/prepared/initial-mixed-eval.json",
+    "source_sha256": "8e29a4bc0123c298f932f74a6eea0e1b76c31d6ff804d1b838926ba0d30c5d68",
+    "release": "results/training/initial-mixed-eval.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/reports/mixed-loss-cpu.json",
+    "source_sha256": "ef3356ebddab5140e191f3d2f0f26a741f2453c1546bb864a2fa5bf1aaf640b9",
+    "release": "results/checks/mixed-loss-cpu.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/reports/length-selection-cpu-check.json",
+    "source_sha256": "4c0b51482b18cd658cb2ec8cbe212adfc3c3fb35c3dfc08c4d57a0668b306210",
+    "release": "results/checks/length-selection-cpu-check.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/reports/oom-data-audit.json",
+    "source_sha256": "621df91ded0ca033f2ecc3d78bf8b56df895b6775625cd036fc8f70ea6dcee6c",
+    "release": "results/checks/oom-data-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/reports/sample10-audit.json",
+    "source_sha256": "6e6ad9fe3b87cff518f8456b99c5ff1b7892ec419450e89aa569f737ef1c5f8e",
+    "release": "results/checks/preference-sample10-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/hyperparameters.md",
+    "source_sha256": "259738cfa9d6fcd0818619e6a34e7fd0a9160a900936fb725f1ceeff5156cb36",
+    "release": "docs/recipes/dpo-hyperparameters.md",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-hyperparameters-20261202/sft.2a800.final.hyperparameters.overrides.json",
+    "source_sha256": "9ca615b0da6e04d4ffc71ffdd2191ea14681fc5b965fc1166c08cf7d51cb8b7a",
+    "release": "configs/sft-initial.overrides.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-recipe-review-20261202/sft.formal.overrides.json",
+    "source_sha256": "8ddfc42a914aef34d3e28e5b454831382e67776ab81f61775ae6f9d55fb85fcd",
+    "release": "configs/sft-formal.overrides.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-recipe-review-20261202/monitoring.policy.json",
+    "source_sha256": "93a285348b9e293d3d71323e26b96d2564c59feadd9cb6c4c083deb0d3ea32ab",
+    "release": "configs/sft-monitoring.policy.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-formal-cloud-sync-20261202/data-audit.json",
+    "source_sha256": "43e25857d8403130664389c94f99f382b4e7699c7f08d9379c3fade25c487cdf",
+    "release": "data/manifests/sft-data-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/flash-dpo2048-20261205/final-summary.json",
+    "source_sha256": "1e908d270702bd01506167e183ed49b5c13e17783f4acf803fbc0e33660ba24f",
+    "release": "data/manifests/preference-generation-summary.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/flash-dpo2048-20261205/manifest.json",
+    "source_sha256": "1d13de4b99cf1587eaac771a04367f25fbcf7e8b155bc8db7356952d56456568",
+    "release": "data/manifests/preference-generation-manifest.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/flash-dpo2048-20261205/skill-used.md",
+    "source_sha256": "3f46500fc65f4fe1ccfbe89f6b1a0de538a526acf2879416c17c27c8fc6dc370",
+    "release": "docs/recipes/negative-construction-skill.md",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-repeat-fresh-20261203-01/confirmed-review.csv",
+    "source_sha256": "b39feac8e8b08fe22006c90d05943b30f0585beba6a098507b1d59063b4a20b4",
+    "release": "results/data-audit/sft-repeat-confirmed43.csv",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-effective-runtime-20261203/conclusion.json",
+    "source_sha256": "498baae29b22e7841826a5191ac856e2a064808ef0aa05bbe24ab9505b67ed4f",
+    "release": "results/checks/sft-runtime-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-export91-failure-20261203/排查结论.md",
+    "source_sha256": "87f2c90e3018e9177f943cdbaa1125f68c15ea5f59266274fb50d0db083ce792",
+    "release": "docs/engineering/sft-export-failure.md",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-export91-failure-20261203/cpu-barrier-reproduction.json",
+    "source_sha256": "4693ec241c95227075b64aab69044fb3258141eff23e3c6d6af27086b29d2715",
+    "release": "results/checks/sft-save-barrier-reproduction.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/sft-checkpoint-fix-20261202/acceptance.json",
+    "source_sha256": "bec2bca644a4ca644469ff1f128ccb7a38ce5e987568ccc343acdd87c4a380ef",
+    "release": "results/checks/sft-save-fix-acceptance.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/tblite-three-model-repeat-20261211/strict-variable-audit.json",
+    "source_sha256": "b62636aca783f207f40c13ae85a82ece63d1500e18f1dc00bec2b56af230b04d",
+    "release": "results/checks/evaluation-variable-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "evidence/tblite-three-model-repeat-20261211/seven-run-score-status-audit.json",
+    "source_sha256": "f71ea9c8783935c3a54edf48ee92755e45041fdb0ee8ecc69b7bb504455cba42",
+    "release": "results/checks/timeout-score-audit.json",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/requirements.txt",
+    "source_sha256": "faa8a011982b624468da2c51e661ecdc7d0ef0a54cc65bf2ecc12f3d8ae12077",
+    "release": "requirements-training.txt",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/uv.lock",
+    "source_sha256": "70621cfd60ca9c9e6bc31a39aa55c2108cb4c7265b2c45a7b4d4d06339ac8275",
+    "release": "historical/dpo/uv.lock",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/adapter.py",
+    "source_sha256": "821e4ffd67f456455f9956f5a516372b4684601be8054bae8f2ddd6ca51116da",
+    "release": "training/dpo/adapter.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/runtime_config.py",
+    "source_sha256": "a3fd81ba5b37dd88fb9f22bad5aa5bc286824c565ea2fdd13f45d463b657ed3b",
+    "release": "training/dpo/runtime_config.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/loss_curves.py",
+    "source_sha256": "57c4ef6848b64f96c9aa929e2610458a98be25211688d75c590ea30353a8b7a4",
+    "release": "training/dpo/loss_curves.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/check_mixed_loss.py",
+    "source_sha256": "ab8a0938c90f10cb462ad240abb3103b2fddb9acdde2a3c1929124b8ea16435f",
+    "release": "training/dpo/check_mixed_loss.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/check_length_selection_cpu.py",
+    "source_sha256": "eadb3b7c58188c2a86c2a8b83adf6b8b0fa35354ff7e95916881e03160bc7c1f",
+    "release": "training/dpo/check_length_selection_cpu.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/check_fused_optimizer_cpu.py",
+    "source_sha256": "ce3db7e594e22fc850357cca9da01f476045af1ef4a829c4d3db2aab5cb8810c",
+    "release": "training/dpo/check_fused_optimizer_cpu.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/train.py",
+    "source_sha256": "2218ed6d51ec20e39c07306bbb1acd43a11b2a4557e6d389dfb96827ca58a5be",
+    "release": "historical/dpo/train.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/preflight.py",
+    "source_sha256": "dc9861e09752e22527449eb86dfbf04785e2e0700352dfcbf0671a78a049cb98",
+    "release": "historical/dpo/preflight.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/reload_verify.py",
+    "source_sha256": "8029207e766081ab7eacc7462503d2c4b2d1a1b15f3606a9e952e64d816dcc92",
+    "release": "historical/dpo/reload_verify.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/tblite_eval.py",
+    "source_sha256": "47b1c79e99e29ae0288bf9de245408a76df1c65ffbb46aa3ff9aa8fe781dff30",
+    "release": "historical/dpo/tblite_eval.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/tblite_compare.py",
+    "source_sha256": "430e8738870426e8dffdddb5455846d2c3c116a2207c23aa86f8f4cfd4d587c9",
+    "release": "historical/dpo/tblite_compare.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/check_full_cpu.py",
+    "source_sha256": "f2e82526684d6a1d3cb2506a99e33f4babdd2cd82598733b7845252754d14d65",
+    "release": "historical/dpo/check_full_cpu.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo-formal2024/check_eval_lifecycle_cpu.py",
+    "source_sha256": "8fe764bb2673122878a8069b039a8c19bee915b05d86d798208f155fbe152832",
+    "release": "historical/dpo/check_eval_lifecycle_cpu.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_formal_entrypoint.py",
+    "source_sha256": "feee264c34b030d089dfdd15d5f56325637c50a2f559d2af9004224224238470",
+    "release": "historical/sft/sft_formal_entrypoint.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_formal_callbacks.py",
+    "source_sha256": "0c5de47357a1ced03281d0c1660ce8563ef3029bc69de614e0c91d240e2edd31",
+    "release": "historical/sft/sft_formal_callbacks.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_checkpointing.py",
+    "source_sha256": "8a10a695820adff26a92bb1dce0cc59df3839b9ed6c97cdf276e4cfc5b7dfb8e",
+    "release": "historical/sft/sft_checkpointing.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_checkpoint_io.py",
+    "source_sha256": "302705848e54d068edf1096d83e927692c6e64d1d117003a34e7e7b9b7434c8b",
+    "release": "historical/sft/sft_checkpoint_io.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/clean_sample.py",
+    "source_sha256": "c90a09c8a79b70b960c50f9cca29e53aa75aa8dc90ffd5660b78c494ecf0f9d9",
+    "release": "historical/curation/clean_sample.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/filter_normal_endings.py",
+    "source_sha256": "8c0f2a678c13bdb70e7aa702f0ecdadca3b61304ce58da7f5cf31e9eb25950de",
+    "release": "historical/curation/filter_normal_endings.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/screen_fabricated_substitutions.py",
+    "source_sha256": "cfdfa0ac5fdfc7aa2671ae3287f2bcf37fb33c69fae4eb9df474bd1d43778285",
+    "release": "historical/curation/screen_fabricated_substitutions.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/convert_native_protocol.py",
+    "source_sha256": "864fbf950ddc0c9fd090cbb2b9060dcf5aaff68c1e1a1937ade554d9680f19f7",
+    "release": "historical/curation/convert_native_protocol.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/audit_zero_mask.py",
+    "source_sha256": "bf4909ae000997cac65a8cc3c67c0f1fb1667d9e01f11780b690e3da71c7ff31",
+    "release": "historical/curation/audit_zero_mask.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/audit_structure_length.py",
+    "source_sha256": "1b63341b0824b5bbd6cc1a6468e3d134a52a64c112c3749f1dad22174f09b907",
+    "release": "historical/curation/audit_structure_length.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/sample_stratified.py",
+    "source_sha256": "416b54f08188ac6973d4ddaab198bbc790626b77dc43f04579b1dd11f6967173",
+    "release": "historical/curation/sample_stratified.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/native_protocol_core.py",
+    "source_sha256": "a735fb6c7fea586029ec722ba0226555d72fbe20c7a0147089e29047e00fb1f0",
+    "release": "historical/curation/native_protocol_core.py",
+    "sanitized": true
+  },
+  {
+    "source": "sft_curate/hardcheck_core.py",
+    "source_sha256": "dcf9ba324bf1a91532e614149fce6cd01bf570be55726272e8ce8c60c62f8c0e",
+    "release": "historical/curation/hardcheck_core.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo/flash_bulk2048.py",
+    "source_sha256": "e5575a83e3c6baf149f7f2daf8c21507c2236b294a8adc64df730165b0179951",
+    "release": "historical/preference/flash_bulk2048.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo/prepare_formal2024.py",
+    "source_sha256": "75704fa5c0c2423aa4b5ad51b40bcef87b5abe52e117f2beb2afb7540edf4e05",
+    "release": "historical/preference/prepare_formal2024.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo/repair_flash_negative_local.py",
+    "source_sha256": "1805caa01a57b9eda279d6776e389cbd35104368956648dbe6b43f5650139e1c",
+    "release": "historical/preference/repair_flash_negative_local.py",
+    "sanitized": true
+  },
+  {
+    "source": "dpo/pilot24_schema.py",
+    "source_sha256": "f6cee4c76d33d3ad7585d82c80fc4f560c0375e1b8a6e2b424c82da702c11405",
+    "release": "historical/preference/pilot24_schema.py",
+    "sanitized": true
+  }
+]

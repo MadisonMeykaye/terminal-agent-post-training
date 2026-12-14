@@ -1,0 +1,22 @@
+{
+  "pair_id": "dpo2048-1808",
+  "source_row_id": "5896f4cfd26a48ef7c318eddda28d2a4d0f08c8b6ab34e14f8f12b45ca17804d",
+  "source_task_id": "file_operations_task_4709",
+  "source_messages_sha256": "482cff2c3a0445c64a6671399478ebb855c77a09e798d5904188f4178ca50277",
+  "fork_message_index": 5,
+  "chosen_scored_tokens": 805,
+  "rejected_scored_tokens": 805,
+  "checks": {
+    "chosen_retokenizes": true,
+    "chosen_independent_mask": true,
+    "rejected_retokenizes": true,
+    "rejected_independent_mask": true,
+    "same_prefix": true,
+    "equal_scored_tokens": true,
+    "sequence_budget": true,
+    "positive_unchanged": true
+  },
+  "source_commands_executed": false,
+  "cut_reason": "equal_length_cut",
+  "subtype": "semantic_verification_check"
+}

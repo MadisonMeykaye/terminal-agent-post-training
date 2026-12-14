@@ -1,0 +1,41 @@
+{
+
+  "passed": true,
+
+  "retained_pairs": 1804,
+
+  "excluded_pairs": 18,
+
+  "updates": 57,
+
+  "retained_max_length": 21566,
+
+  "reference_rows_exactly_aligned": true,
+
+  "native_sampler_all_rows_once": true,
+
+  "native_sampler_longest_first": true,
+
+  "raw_training_data_unchanged": true,
+
+  "validation_unchanged": true,
+
+  "activation_offloading": false,
+
+  "empirical_estimated_peak_GiB": {
+
+    "20000": 65.04023073784174,
+
+    "22000": 69.19425381162591,
+
+    "24000": 73.34827688541009
+
+  },
+
+  "GPU_capacity_GiB": 79.25,
+
+  "estimate_method": "22.5 GiB observed idle allocation + linearly scaled variable peak, including failed allocation, +1 GiB non-PyTorch; not a measured CUDA peak or upper bound",
+
+  "GPU_used": false
+
+}

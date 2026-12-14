@@ -1,0 +1,381 @@
+{
+
+  "historical-base": {
+
+    "n": 100,
+
+    "mean": 0.01,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 10,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 10,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 59,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 59
+
+      },
+
+      "RuntimeError": {
+
+        "total": 1,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 1
+
+      }
+
+    }
+
+  },
+
+  "historical-step78": {
+
+    "n": 100,
+
+    "mean": 0.0733125,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 1,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 1,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 84,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 84
+
+      },
+
+      "RuntimeError": {
+
+        "total": 1,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 1
+
+      }
+
+    }
+
+  },
+
+  "historical-sft_dpo57": {
+
+    "n": 100,
+
+    "mean": 0.07073,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 2,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 2,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 76,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 76
+
+      }
+
+    }
+
+  },
+
+  "base": {
+
+    "n": 100,
+
+    "mean": 0.011000000000000001,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 2,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 2,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 74,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 74
+
+      },
+
+      "RuntimeError": {
+
+        "total": 1,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 1
+
+      }
+
+    }
+
+  },
+
+  "base-round2": {
+
+    "n": 100,
+
+    "mean": 0.0,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 4,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 4,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 71,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 71
+
+      },
+
+      "RuntimeError": {
+
+        "total": 2,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 2
+
+      }
+
+    }
+
+  },
+
+  "step78": {
+
+    "n": 100,
+
+    "mean": 0.04,
+
+    "abnormal_positive": [
+
+      {
+
+        "run": "step78",
+
+        "task": "auth_token_race_condition",
+
+        "exception": "AgentTimeoutError",
+
+        "score": 1.0
+
+      }
+
+    ],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 6,
+
+        "one": 1,
+
+        "partial": 0,
+
+        "zero": 5,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 84,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 84
+
+      },
+
+      "RuntimeError": {
+
+        "total": 1,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 1
+
+      }
+
+    }
+
+  },
+
+  "step57": {
+
+    "n": 100,
+
+    "mean": 0.075367,
+
+    "abnormal_positive": [],
+
+    "by_exception": {
+
+      "AgentTimeoutError": {
+
+        "total": 4,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 4,
+
+        "null": 0
+
+      },
+
+      "ContextLengthExceededError": {
+
+        "total": 69,
+
+        "one": 0,
+
+        "partial": 0,
+
+        "zero": 0,
+
+        "null": 69
+
+      }
+
+    }
+
+  }
+
+}

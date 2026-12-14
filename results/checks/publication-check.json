@@ -1,0 +1,11 @@
+{
+  "secret_pattern_check": "passed",
+  "internal_markdown_links": "passed",
+  "python_syntax": "passed",
+  "cpu_unit_tests": 8,
+  "sample_pair_lengths": [
+    770,
+    805
+  ],
+  "gpu_used": false
+}

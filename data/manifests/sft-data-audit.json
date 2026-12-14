@@ -1,0 +1,69 @@
+{
+
+  "passed": true,
+
+  "splits": {
+
+    "train": {
+
+      "rows": 12988,
+
+      "full_tokens": 105998129,
+
+      "supervised_tokens": 37455451,
+
+      "maximum_tokens": 27992,
+
+      "by_source": {
+
+        "easy": 7856,
+
+        "medium": 1255,
+
+        "tmax": 3877
+
+      },
+
+      "loss_masks_full_sequence_binary_nonempty": true
+
+    },
+
+    "validation": {
+
+      "rows": 607,
+
+      "full_tokens": 5609648,
+
+      "supervised_tokens": 1910495,
+
+      "maximum_tokens": 27832,
+
+      "by_source": {
+
+        "easy": 450,
+
+        "medium": 80,
+
+        "tmax": 77
+
+      },
+
+      "loss_masks_full_sequence_binary_nonempty": true
+
+    }
+
+  },
+
+  "row_id_overlap": 0,
+
+  "prior_task_and_benchmark_isolation_inherited": true,
+
+  "scope": "Exact synced Parquet hashes plus full CPU length/mask/count audit; no resampling, filtering or training",
+
+  "gpu_used": false,
+
+  "training_started": false,
+
+  "finished_at": 1796199313.4590368
+
+}

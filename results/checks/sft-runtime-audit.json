@@ -1,0 +1,157 @@
+{
+
+  "status": "CPU and historical-log audit complete; real GPU numerical consistency pending",
+
+  "scope": "RoPE, EOS supervision, template/tokenizer/thinking, training/inference backends. No data-cause conclusion.",
+
+  "rope": {
+
+    "status": "CPU actual module reconstruction passed for HF and vLLM on both base and best78",
+
+    "theta": 1000000,
+
+    "head_dim": 128,
+
+    "HF_inv_freq_dtype": "float32",
+
+    "neox_style": true,
+
+    "HF_vs_vLLM_inverse_frequency_max_abs_error": 0.0,
+
+    "BF16_cos_sin_cache_max_abs_error_at_positions": [
+
+      0,
+
+      1,
+
+      1023,
+
+      8191,
+
+      27991,
+
+      32767
+
+    ],
+
+    "BF16_cos_sin_cache_error": 0.0,
+
+    "rank_boundary": "Original training rank0/rank1 GPU buffers were not recorded. Installed frozen HFModelWrapper preserves nonpersistent FP32 buffers on meta initialization; configured buffer dtype isFP32. Historical GPU behavior still needs a two-rank check."
+
+  },
+
+  "eos": {
+
+    "eos_token": "<|im_end|>",
+
+    "eos_id": 151645,
+
+    "pad_token": "<|endoftext|>",
+
+    "pad_id": 151643,
+
+    "train_expected_supervised_EOS": 122424,
+
+    "train_actual_supervised_EOS": 122424,
+
+    "validation_expected_supervised_EOS": 5901,
+
+    "validation_actual_supervised_EOS": 5901,
+
+    "nonassistant_EOS_supervised": 0,
+
+    "installed_sampling_params_ignore_eos": false,
+
+    "installed_effective_stop_ids": [
+
+      151645
+
+    ],
+
+    "separate_observation": {
+
+      "training_final_turns_masked_by_completion_rule": 2010,
+
+      "validation_final_turns_masked_by_completion_rule": 113,
+
+      "causality": "Not attributed as cause of repetitive generation; does not mean EOS was generally lost by PAD masking."
+
+    }
+
+  },
+
+  "template": {
+
+    "status": "Consistent in frozen training headers, tokenizer semantics and actual evaluation job configs/logs",
+
+    "sha256": "5075379fa7e6f48d871ecfb730e848b3d9163e9399052d1be5c35294e2a2bb82",
+
+    "base_and_best78_default_templates_equal_frozen": true,
+
+    "canonical_tokenizer_backend_JSON_equal": true,
+
+    "vocab_size": 151669,
+
+    "train_assistant_headers_checked": 131436,
+
+    "train_assistant_header_errors": 0,
+
+    "enable_thinking": false,
+
+    "special_markers_and_generation_header": "Same current frozen native Qwen3 nonthinking header; real dataset and serving use it.",
+
+    "retokenization_boundary": "Previous whole-token/mask audit checked every role/header/mask structurally; fresh whole-message retokenization sampled63 training and3 validation rows, not every row."
+
+  },
+
+  "backends": {
+
+    "training": "SkyRL native FSDP2 + Transformers5.16.1 + FlashAttention2, microbatch padding removal",
+
+    "evaluation_base_and_best78": "vLLM0.33.0; both historical server logs selectFLASH_ATTN, dtypeBF16, no quantization, max_model_len32768",
+
+    "not_same_implementation": true,
+
+    "sampling_both": {
+
+      "temperature": 0,
+
+      "thinking": false,
+
+      "max_turns": null,
+
+      "max_output_per_turn": 8192,
+
+      "top_p": 1.0,
+
+      "top_k": -1,
+
+      "min_p": 0.0,
+
+      "seed": 42
+
+    },
+
+    "base_total_concurrency": 24,
+
+    "best78_total_concurrency": 8,
+
+    "real_GPU_logprob_loss_gradient_equivalence": "not verified: currently no CUDA GPU available",
+
+    "CPU_loss_scaling": "Native collator/cross_entropy micro1/2 + simulated DP2 gradients match global mean reference; does not validate real distributed/CUDA kernels."
+
+  },
+
+  "remaining_GPU_acceptance": [
+
+    "Rebuild actual two-rank FSDP initialization; compare each rank RoPE inv_freq dtype/values against expected1e6.",
+
+    "On fixed input and weights, compare actual Qwen3 supervised logprobs/loss/gradients with microbatch padding removal on/off.",
+
+    "On the same exported checkpoint and fixed token IDs, compare HF and vLLM next-token logprobs/topk, then short deterministic generations with equal serving concurrency."
+
+  ],
+
+  "changes": "Only audit programs and report artifacts; no training restart, inference rerun or dataset/config modification."
+
+}

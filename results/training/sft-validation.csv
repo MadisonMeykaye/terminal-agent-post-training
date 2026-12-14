@@ -1,0 +1,5 @@
+step,validation_loss,hf_export_complete
+52,0.36691,true
+65,0.35660,true
+78,0.34983,true
+91,0.34450,false

@@ -1,0 +1,83 @@
+{
+
+  "passed": true,
+
+  "failure": {
+
+    "timeout_seconds": 1,
+
+    "injected_rank0_write_delay_seconds": 3,
+
+    "ranks": [
+
+      {
+
+        "rank": 1,
+
+        "ok": false,
+
+        "error": "[/__w/pytorch/pytorch/third_party/gloo/gloo/transport/tcp/unbound_buffer.cc:78] Timed out waiting 1000ms for recv operation to complete"
+
+      },
+
+      {
+
+        "rank": 0,
+
+        "ok": false,
+
+        "error": "[/__w/pytorch/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:561] Connection closed by peer [127.0.1.1]:7059. This is typically caused by a remote worker crashing. Check the logs of the remote worker before reporting an error. GLHF! \ud83c\udfd6\ufe0f"
+
+      }
+
+    ],
+
+    "hf_reload_passed": false
+
+  },
+
+  "success": {
+
+    "timeout_seconds": 10,
+
+    "injected_rank0_write_delay_seconds": 3,
+
+    "ranks": [
+
+      {
+
+        "rank": 0,
+
+        "ok": true,
+
+        "seconds": 3.141168230213225
+
+      },
+
+      {
+
+        "rank": 1,
+
+        "ok": true,
+
+        "seconds": 3.141173420008272
+
+      }
+
+    ],
+
+    "hf_reload_passed": true
+
+  },
+
+  "native_save_source_sha256": "d7c85fc53d28fc37b0d0fc862d44c424a235f8ebb199e0155f4a40b8a1da598d",
+
+  "scope": "Unchanged installed native HF writer method + actual CPU Gloo and tiny Qwen3 save/reload; delay1:3 mechanism test, not GPU/AutoFS performance proof",
+
+  "gpu_used": false,
+
+  "formal_weights_read": false,
+
+  "temporary_fixture_weights_removed": true
+
+}
