@@ -1,0 +1,22 @@
+{
+  "step": 0,
+  "mean_reward": 0.3984375,
+  "datasets": {
+    "endless": {
+      "mean_reward": 0.5625,
+      "full_credit": 18,
+      "partial_credit": 0,
+      "zero_scored": 9,
+      "context_limit": 5,
+      "timeouts": 0
+    },
+    "tblite": {
+      "mean_reward": 0.234375,
+      "full_credit": 7,
+      "partial_credit": 1,
+      "zero_scored": 6,
+      "context_limit": 16,
+      "timeouts": 2
+    }
+  }
+}

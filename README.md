@@ -6,7 +6,13 @@
 
 项目展示完整实验过程：**基础能力提升 → SFT 后单轮机械复读恶化 → 偏好训练显著抑制单轮机械复读，跨轮循环仍未解决。**
 
-## 主要结果
+## 在线 RL 与同分布泛化
+
+[三次训练与失败分析](docs/11-rl.md) · [640 次逐题结果](results/rl/endless32.csv) · [训练与验证划分](data/manifests/rl429.json) · [复算脚本](scripts/compare_rl.py)
+
+在相同 Endless32 留出题上，各模型独立评测五轮。DPO 为 53.125%，第二次 RL step11 为 50.000%，第三次 RL step10 为 **56.875%**，step20 回落至 51.875%。第三次 RL 在 TBLite100 的满分数从 6 降至 3，跨轮循环也未改善。两个任务集分别报告。
+
+## Base、SFT 与 SFT+DPO 的主要结果
 
 每格为两轮平均；计数单位是每100题的平均题数。平均任务分保留部分分，和满分率分开报告。
 
@@ -92,4 +98,4 @@ tests/               数据契约与统计口径检查
 
 框架：[SkyRL](https://github.com/skyrl-project/SkyRL)、[TRL](https://huggingface.co/docs/trl/dpo_trainer)、[Harbor](https://github.com/harbor-framework/harbor)、[vLLM](https://docs.vllm.ai/en/stable/usage/reproducibility/)。数据：[NVIDIA Nemotron-Terminal-Corpus](https://huggingface.co/datasets/nvidia/Nemotron-Terminal-Corpus)、[TMax SFT](https://huggingface.co/datasets/allenai/tmax-sft)。来源revision、许可与引用见 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)。
 
-这里的任务分数绝对值仍然较低。项目证明的是特定数据与训练流程下观测到的能力和行为变化；未完成数据配比、β、SFT系数、LoRA/全参的独立消融。合成负例的工具反馈含回放内容，不冒充teacher真实执行。仓库聚焦Base→SFT→SFT+DPO，后续RL不纳入这组结果。
+这里的任务分数绝对值仍然较低。项目证明的是特定数据与训练流程下观测到的能力和行为变化；未完成数据配比、β、SFT系数、LoRA/全参的独立消融。合成负例的工具反馈含回放内容，不冒充teacher真实执行。在线 RL 使用独立评测表。
